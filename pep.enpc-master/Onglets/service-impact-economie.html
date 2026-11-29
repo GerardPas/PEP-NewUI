@@ -1,0 +1,12 @@
+---
+layout: default
+title: PEP - Études d'Impact et Économie Quantitative
+description: "Analyses coûts-bénéfices, études d'impact socio-économique, économétrie et modélisation financière de vos investissements."
+permalink: /services/impact-economie/
+service: impact-economie
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services/header.html service=s %}
+{% include services/content.html service=s %}
+{% include home/contact.html %}

@@ -28,3 +28,13 @@
   url: https://www.caisse-epargne.fr/ile-de-france/
   width: 200
   height: 42
+
+# Pas une entreprise : la COP RSE rassemble chaque année les Junior-Entreprises
+# autour de leur charte RSE. Le lien mène à notre article, d'où `internal`.
+- name: COP RSE 2026
+  logo: logo-coprse.png
+  url: /COP-RSE/
+  internal: true
+  square: true          # logo presque carré : affiché plus haut que les logotypes
+  width: 437
+  height: 306

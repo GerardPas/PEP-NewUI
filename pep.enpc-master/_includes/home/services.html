@@ -6,7 +6,8 @@
 
         <div class="pep-services-grid">
             {% for service in site.data.services %}
-            <a class="pep-service" id="service-{{ service.slug }}" href="{{ site.baseurl }}{{ service.href }}">
+            <a class="pep-service" id="service-{{ service.slug }}" href="{{ site.baseurl }}{{ service.href }}"
+               style="--svc: #{{ service.color }}; --tone: #{{ service.tone }};">
                 {% include responsive-image.html
                      src=service.img_src
                      widths="1000,600"

@@ -3,9 +3,7 @@ Reprend la grille .pep-service de home/services.html. Les liens pointent sur
 /en/services/<slug>/ : `service.href` porte le chemin français, et l'ajouter en
 double dans _data/services.yml ne servirait qu'à répéter le slug.
 
-La carte française déroule `prestations`. Il n'existe pas de `prestations_en` —
-le périmètre arrêté couvrait le positionnement et les capacités — donc ce sont les
-quatre premières `capacites_en` qui tiennent ce rôle.
+La carte déroule `prestations_en`, pendant anglais de `prestations`.
 {%- endcomment -%}
 <section class="pep-services" id="our-services">
     <div class="container">
@@ -16,7 +14,8 @@ quatre premières `capacites_en` qui tiennent ce rôle.
         <div class="pep-services-grid">
             {% for service in site.data.services %}
             <a class="pep-service" id="service-{{ service.slug }}"
-               href="{{ site.baseurl }}/en/services/{{ service.slug }}/">
+               href="{{ site.baseurl }}/en/services/{{ service.slug }}/"
+               style="--svc: #{{ service.color }}; --tone: #{{ service.tone }};">
                 {% include responsive-image.html
                    src=service.img_src
                    widths="1000,600"
@@ -30,7 +29,7 @@ quatre premières `capacites_en` qui tiennent ce rôle.
                     <span class="pep-service-reveal">
                         <span class="pep-service-reveal-in">
                             <span class="pep-service-items">
-                                {% for c in service.capacites_en limit: 4 %}
+                                {% for c in service.prestations_en %}
                                 <span class="pep-service-item">{{ c }}</span>
                                 {% endfor %}
                             </span>

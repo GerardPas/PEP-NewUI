@@ -1,0 +1,14 @@
+---
+layout: default
+title: PEP - Calcul de Structure et Modélisation Physique
+description: "Éléments finis, Eurocodes, optimisation topologique, simulations thermiques RE2020 et diagnostic d'ouvrages existants."
+permalink: /services/calcul-structure/
+service: calcul-structure
+redirect_from:
+  - /services/genie-mecanique-construction/
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services/header.html service=s %}
+{% include services/content.html service=s %}
+{% include home/contact.html %}

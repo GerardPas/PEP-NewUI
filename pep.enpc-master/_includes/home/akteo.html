@@ -1,0 +1,56 @@
+{%- comment -%}
+Mise en avant de l'offre Climat avec Akteo, avant « Qui sommes-nous ». Reprend la
+page 6 de la plaquette 028 : photo, bandeau vert, logos Bilan Carbone® et Akteo.
+Paramètre `lang` = "en" pour la version anglaise.
+{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign climat = site.data.services | where: "slug", "climat-decarbonation" | first -%}
+<section class="pep-home-akteo" aria-labelledby="home-akteo-title">
+    <div class="container">
+        <div class="pep-home-akteo-card">
+            <div class="pep-home-akteo-media">
+                {% include responsive-image.html src=climat.img_src widths="1000,600"
+                   sizes="(min-width: 992px) 470px, 100vw" alt="" width="1000" height="800" %}
+            </div>
+
+            <div class="pep-home-akteo-body">
+                <p class="pep-home-akteo-tag">{% if en %}{{ climat.title_en }}{% else %}{{ climat.title }}{% endif %}</p>
+                <h2 class="pep-home-akteo-title" id="home-akteo-title">
+                    {% if en %}A certified Bilan Carbone®, with Akteo{% else %}Un Bilan Carbone® certifié, avec Akteo{% endif %}
+                </h2>
+                <p class="pep-home-akteo-say">
+                    {% if en %}
+                    Under the authority of the Ministry for the Ecological Transition and
+                    working with the certified consultancy Akteo, Ponts Études Projets
+                    delivers rigorous, auditable carbon footprints and decarbonisation
+                    pathways that comply directly with CSRD requirements.
+                    {% else %}
+                    Placée sous la tutelle du Ministère de la Transition écologique et
+                    associée au cabinet certifié Akteo, Ponts Études Projets garantit des
+                    bilans et des trajectoires de décarbonation rigoureux, auditables et
+                    directement conformes aux exigences de la CSRD.
+                    {% endif %}
+                </p>
+                <ul class="pep-home-akteo-axes">
+                    {% if en %}
+                    <li>Mitigation</li><li>Adaptation</li><li>Funding</li><li>Regulation</li>
+                    {% else %}
+                    <li>Atténuation</li><li>Adaptation</li><li>Financements</li><li>Réglementaire</li>
+                    {% endif %}
+                </ul>
+                <div class="pep-home-akteo-foot">
+                    <div class="pep-home-akteo-marks">
+                        {% include responsive-image.html src="img/akteo/bilan-carbone.png" widths="600" sizes="120px"
+                           alt="Bilan Carbone®" class="pep-home-akteo-bc" width="600" height="211" %}
+                        {% include responsive-image.html src="img/akteo/akteo-vert.png" widths="600" sizes="120px"
+                           alt="Akteo" class="pep-home-akteo-logo" width="600" height="148" %}
+                    </div>
+                    <a class="pep-btn pep-btn-solid pep-home-akteo-cta"
+                       href="{{ site.baseurl }}{% if en %}/en/services/{{ climat.slug }}/{% else %}{{ climat.href }}{% endif %}#akteo">
+                        {% if en %}Discover the offer{% else %}Découvrir l'offre{% endif %}
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

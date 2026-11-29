@@ -5,8 +5,8 @@
 
             <ul class="pep-partners-logos">
                 {% for p in site.data.partenaires %}
-                <li class="pep-partner">
-                    <a href="{{ p.url }}" target="_blank" rel="noopener">
+                <li class="pep-partner{% if p.square %} pep-partner-square{% endif %}">
+                    {% if p.internal %}<a href="{{ site.baseurl }}{{ p.url }}">{% else %}<a href="{{ p.url }}" target="_blank" rel="noopener">{% endif %}
                         {% capture logo %}img/partenaires/{{ p.logo }}{% endcapture %}
                         {% include responsive-image.html src=logo widths="428"
                            sizes="220px" alt=p.name
