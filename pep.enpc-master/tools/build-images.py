@@ -38,6 +38,9 @@ CIBLES = [
     ("img/logos/clients",      [240],             False),
     ("img/partenaires",        [428],             False),
     ("img/presentation",       [800],             False),
+    ("img/plaquettes",         [400],             False),   # aperçus de couverture, affichés en 200 px
+    ("img/akteo",              [600],             False),   # logos du partenaire Akteo
+    ("img/ecole",              [400],             False),
     ("img/rapports",           [500],             False),   # couvertures affichées en 250 px
     ("img/newsletter/images",  [1920, 960],       False),
     ("mission",                [340],             False),
@@ -91,10 +94,9 @@ def derives(chemin_source, largeurs, force=False):
                 )
             copie.save(webp, "WEBP", quality=QUALITE_WEBP, method=6)
             produits += [jpg, webp]
-
-            # Les largeurs supérieures à l'original produiraient un doublon.
-            if l_effective == largeur_source:
-                break
+            # Pas d'arrêt quand la source est plus petite que la largeur demandée :
+            # les plus petites largeurs doivent quand même exister, les includes
+            # les référencent dans leur srcset.
 
         return produits
 

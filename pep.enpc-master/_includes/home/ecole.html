@@ -1,0 +1,55 @@
+{%- comment -%}
+L'École des Ponts, seule : reprend « L'excellence académique » de la plaquette 028
+(page 2). Paramètre `lang` = "en" pour la version anglaise.
+{%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+<section class="pep-ecole" aria-labelledby="ecole-title">
+    <div class="container">
+        <div class="pep-ecole-grid">
+            <div class="pep-ecole-mark">
+                {% include responsive-image.html src="img/ecole/logo-enpc-ipp.png" widths="400" sizes="170px"
+                   alt="École nationale des ponts et chaussées — Institut Polytechnique de Paris" width="400" height="676" %}
+            </div>
+
+            <div class="pep-ecole-text">
+                {% if en %}
+                <p class="pep-ecole-kicker">Our school</p>
+                <h2 class="pep-ecole-title" id="ecole-title">École nationale des ponts et chaussées</h2>
+                <p>
+                    Founded in 1747, École des Ponts is one of the oldest engineering
+                    schools in the world. Under the authority of the Ministry for the
+                    Ecological Transition and a member of Institut Polytechnique de Paris,
+                    it trains engineers able to take on the major challenges of our time:
+                    climate, cities, mobility, industry and digital technology.
+                </p>
+                <p>
+                    Its research laboratories and teaching departments are the source of
+                    the expertise our students bring to every assignment.
+                </p>
+                {% else %}
+                <p class="pep-ecole-kicker">Notre école</p>
+                <h2 class="pep-ecole-title" id="ecole-title">L'École nationale des ponts et chaussées</h2>
+                <p>
+                    Fondée en 1747, l'École des Ponts est l'une des plus anciennes écoles
+                    d'ingénieurs au monde. Placée sous la tutelle du Ministère de la
+                    Transition écologique et membre de l'Institut Polytechnique de Paris,
+                    elle forme des ingénieurs capables de répondre aux grands défis de
+                    notre temps&nbsp;: climat, ville, mobilité, industrie et numérique.
+                </p>
+                <p>
+                    Ses laboratoires de recherche et ses départements d'enseignement sont
+                    la source des compétences que nos élèves mettent au service de chaque
+                    mission.
+                </p>
+                {% endif %}
+
+                <ul class="pep-ecole-facts">
+                    <li><strong>11</strong>{% if en %}research laboratories{% else %}laboratoires de recherche{% endif %}</li>
+                    <li><strong>718</strong>{% if en %}doctoral students{% else %}doctorants{% endif %}</li>
+                    <li><strong>6</strong>{% if en %}teaching departments{% else %}départements d'enseignement{% endif %}</li>
+                    <li><strong>IP Paris</strong>{% if en %}member school{% else %}école membre{% endif %}</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>

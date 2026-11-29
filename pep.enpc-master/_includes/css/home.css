@@ -440,7 +440,8 @@
 
 .pep-about-text p {
     margin: 0 0 18px;
-    text-align: left;
+    text-align: justify;
+    hyphens: auto;
     font-family: {{ site.data.template.font.primary }};
     font-size: 15.5px;
     font-weight: 400;
@@ -461,8 +462,8 @@
 }
 
 .pep-about-marks img {
-    max-width: 138px;
-    max-height: 58px;
+    max-width: 190px;
+    max-height: 92px;
     width: auto;
     height: auto;
     opacity: .72;
@@ -475,13 +476,21 @@
     filter: grayscale(0);
 }
 
+/* Logos plus grands et en couleur : ils étaient jugés trop petits. */
+.pep-about-marks-lg img {
+    max-width: 220px;
+    max-height: 110px;
+    opacity: 1;
+    filter: none;
+}
+
 @media (min-width: 992px) {
     .pep-about { padding: 104px 0; }
 
     /* The text column carries the measure, so the pair is centred rather than
        stretched across the full container with dead space in the middle. */
     .pep-about-grid {
-        grid-template-columns: minmax(0, 64ch) 200px;
+        grid-template-columns: minmax(0, 64ch) 290px;
         gap: 64px;
         justify-content: center;
     }
@@ -493,7 +502,8 @@
         border-left: 1px solid #{{ site.data.template.color.line }};
     }
 
-    .pep-about-marks img { max-width: 160px; }
+    .pep-about-marks img { max-width: 210px; max-height: 104px; }
+    .pep-about-marks-lg img { max-width: 250px; max-height: 120px; }
 }
 
 
@@ -555,6 +565,25 @@
     background-image:
         linear-gradient(to top, rgba(11, 20, 30, .94) 0%, rgba(11, 20, 30, .78) 46%, rgba(11, 20, 30, .38) 100%);
     transition: opacity .45s ease;
+}
+
+/* Teinte de la photo (--tone) et filet de la couleur de l'offre (--svc),
+   posés en variables par home/services.html depuis _data/services.yml. */
+.pep-service[style] .pep-service-scrim {
+    background-image: linear-gradient(to top,
+        color-mix(in srgb, var(--tone) 97%, transparent) 0%,
+        color-mix(in srgb, var(--tone) 80%, transparent) 46%,
+        color-mix(in srgb, var(--tone) 35%, transparent) 100%);
+}
+
+.pep-service[style]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background-color: var(--svc);
 }
 
 .pep-service-body {
@@ -653,6 +682,14 @@
         background-image:
             linear-gradient(to top, rgba(11, 20, 30, .96) 0%, rgba(11, 20, 30, .9) 55%, rgba(11, 20, 30, .66) 100%);
     }
+
+    .pep-service[style]:hover .pep-service-scrim,
+    .pep-service[style]:focus-visible .pep-service-scrim {
+        background-image: linear-gradient(to top,
+            var(--tone) 0%,
+            color-mix(in srgb, var(--tone) 92%, transparent) 55%,
+            color-mix(in srgb, var(--tone) 70%, transparent) 100%);
+    }
 }
 
 @media (min-width: 768px) {
@@ -666,6 +703,18 @@
     .pep-service { min-height: 380px; }
     .pep-service-body { padding: 32px 34px; }
     .pep-service-title { font-size: 17px; }
+
+    /* Cinq offres : la dernière tuile occupe toute la largeur. */
+    .pep-service:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 320px; }
+}
+
+/* Sur grand écran, trois tuiles puis deux plus larges. */
+@media (min-width: 992px) {
+    .pep-services-grid { grid-template-columns: repeat(6, 1fr); }
+    .pep-service { grid-column: span 2; }
+    .pep-service:nth-child(n+4) { grid-column: span 3; }
+    .pep-service:last-child:nth-child(odd) { grid-column: span 3; min-height: 380px; }
+    .pep-service-body { padding: 28px 28px; }
 }
 
 /* Without hover the reveal is always open, so the card carries its whole list
@@ -1120,6 +1169,13 @@ h2.pep-partners-title {
         width: 220px;
         height: 40px;
     }
+
+    .pep-partner-square img { width: 120px; height: 84px; }
+}
+
+.pep-partner-square img {
+    width: 100px;
+    height: 70px;
 }
 
 /* --------------------------------------------------------------------------
@@ -1205,4 +1261,254 @@ section#contact .pep-cta-title {
     .pep-partner a:focus-visible img {
         transform: none;
     }
+}
+
+
+/* --------------------------------------------------------------------------
+   Offre Climat avec Akteo (home/akteo.html) — d'après la page 6 de la
+   plaquette : photo, bandeau vert, fond bleu marine.
+   -------------------------------------------------------------------------- */
+
+.pep-home-akteo {
+    padding: 0 0 74px;
+    background-color: #fff;
+}
+
+.pep-home-akteo-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: #{{ site.data.template.color.primary }};
+    box-shadow: 0 26px 50px -36px rgba(11, 20, 30, .7);
+}
+
+.pep-home-akteo-media {
+    position: relative;
+    min-height: 220px;
+}
+
+.pep-home-akteo-media picture,
+.pep-home-akteo-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pep-home-akteo-body {
+    position: relative;
+    padding: 30px 26px 32px;
+    color: #fff;
+    background-image:
+        linear-gradient(115deg, transparent 0 91%, rgba(31, 138, 76, .55) 91% 91.5%, transparent 91.5% 94%, rgba(31, 138, 76, .55) 94% 94.5%, transparent 94.5%);
+}
+
+.pep-home-akteo-tag {
+    display: inline-block;
+    margin: 0 0 16px;
+    padding: 7px 14px;
+    border-radius: 10px;
+    text-align: left;
+    font-family: {{ site.data.template.font.secondary }};
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #1f8a4c;
+}
+
+h2.pep-home-akteo-title {
+    margin: 0 0 14px;
+    text-transform: none;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #fff;
+}
+
+.pep-home-akteo-say {
+    margin: 0 0 18px;
+    text-align: justify;
+    hyphens: auto;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 15px;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, .88);
+}
+
+.pep-home-akteo-axes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.pep-home-akteo-axes li {
+    padding: 6px 13px;
+    border: 1px solid #9cf097;
+    border-radius: 999px;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.pep-home-akteo-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.pep-home-akteo-marks {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.pep-home-akteo-bc {
+    width: 104px;
+    height: auto;
+    padding: 6px 10px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-sizing: content-box;
+}
+
+.pep-home-akteo-logo {
+    width: 112px;
+    height: auto;
+}
+
+a.pep-home-akteo-cta,
+a.pep-home-akteo-cta:visited {
+    color: #10301c;
+    background-color: #9cf097;
+    border-color: #9cf097;
+}
+
+a.pep-home-akteo-cta:hover,
+a.pep-home-akteo-cta:focus {
+    color: #10301c;
+    background-color: #fff;
+    border-color: #fff;
+}
+
+@media (min-width: 768px) {
+    .pep-home-akteo { padding-bottom: 92px; }
+    .pep-home-akteo-body { padding: 40px 42px; }
+    h2.pep-home-akteo-title { font-size: 28px; }
+}
+
+@media (min-width: 992px) {
+    .pep-home-akteo-card { grid-template-columns: 5fr 7fr; }
+    .pep-home-akteo-media { min-height: 100%; }
+}
+
+/* --------------------------------------------------------------------------
+   L'École des Ponts (home/ecole.html)
+   -------------------------------------------------------------------------- */
+
+.pep-ecole {
+    padding: 74px 0;
+    color: #fff;
+    background-color: #{{ site.data.template.color.primary }};
+}
+
+.pep-ecole-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.pep-ecole-mark {
+    text-align: center;
+}
+
+.pep-ecole-mark img {
+    width: 150px;
+    height: auto;
+}
+
+.pep-ecole-kicker {
+    margin: 0 0 8px;
+    text-align: left;
+    text-transform: uppercase;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .17em;
+    color: #{{ site.data.template.color.secondary }};
+}
+
+h2.pep-ecole-title {
+    margin: 0 0 20px;
+    text-transform: none;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #fff;
+}
+
+.pep-ecole-text p:not(.pep-ecole-kicker) {
+    margin: 0 0 16px;
+    text-align: justify;
+    hyphens: auto;
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, .86);
+}
+
+.pep-ecole-facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pep-ecole-facts li {
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, .22);
+    font-family: {{ site.data.template.font.primary }};
+    font-size: 13px;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, .8);
+}
+
+.pep-ecole-facts strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+}
+
+@media (min-width: 768px) {
+    .pep-ecole { padding: 96px 0; }
+    h2.pep-ecole-title { font-size: 32px; }
+    .pep-ecole-facts { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 992px) {
+    .pep-ecole-grid {
+        grid-template-columns: 220px minmax(0, 68ch);
+        gap: 70px;
+        justify-content: center;
+    }
+    .pep-ecole-mark {
+        padding-right: 50px;
+        border-right: 1px solid rgba(255, 255, 255, .2);
+    }
+    .pep-ecole-mark img { width: 170px; }
 }

@@ -1,129 +1,96 @@
-# Lignes de services orientées client — source unique pour le méga-menu,
-# la grille de la landing et les quatre pages /services/<slug>/.
+# Offres de services — source unique pour le menu, la grille de l'accueil, la
+# page /competences/ et les cinq pages /services/<slug>/ (FR et EN).
 #
-# `prestations` reste court : c'est ce qui s'affiche au survol d'une carte et
-# dans le méga-menu. Le détail vit dans `capacites`, `departements` et `etudes`.
-# Les études et les chiffres proviennent des plaquettes 028 (assets/).
+# Les cinq offres, leurs textes, leurs couleurs et leurs études proviennent de
+# la plaquette générale 028 (assets/Plaquette_PEP_028.pdf) ; les plaquettes
+# de département (assets/Plaquette_<DEP>_028.pdf) complètent les axes.
+#
+# Champs
+#   tone         teinte sombre relevée sur la photo : fond du détail des
+#                offres sur la page /competences/ et voile des tuiles
+#   color        teinte de l'offre, reprise de la plaquette (sans #) : bandeau,
+#                encadrés des études, voile des tuiles photo
+#   prestations  4 lignes courtes, affichées au survol des tuiles photo
+#   intro        accroche de l'offre (un paragraphe)
+#   axes         2 ou 3 axes principaux, rédigés — remplacent l'ancienne liste
+#                « Ce que nous savons faire »
+#   etudes       2 références, les plus complètes de la plaquette
+#   plaquettes   la première sert d'aperçu (img/plaquettes/<file sans .pdf>-1.jpg)
+#   akteo        affiche le bloc partenaire Akteo sur la page de l'offre
 
-- title: Transition écologique &amp; durable
-  title_plain: Transition écologique et durable
-  slug: transition-ecologique
-  title_en: Ecological &amp; sustainable transition
-  lead_en: >
-    Urban, territorial and mobility solutions serving the ecological
-    transition.
-  intro_en:
-    - >
-      École des Ponts, under the authority of the French Ministry for the
-      Ecological Transition, trains engineers attuned to climate and energy
-      challenges. Working with 12 research laboratories, the school develops
-      innovative solutions for sustainable cities, mobility and the responsible
-      economy.
-    - >
-      Are you a local authority, a land-use planner, a property developer, a
-      network concession holder or a transport operator? Do you need to
-      transform your activities to adapt them to climate change, limit their
-      impact and meet the requirements of those who commission you? Ponts
-      Études Projets supports you on your urban, energy, water and sanitation,
-      industrial ecology and mobility projects.
-  capacites_en:
-    - Analyse a context to define an urban or territorial strategy
-    - Carry out a benchmark or a market study
-    - Model the economic and environmental impacts of different options
-    - Build an action plan with its indicators and recommendations
-    - Run simulations and impact studies
-    - Conduct a public consultation or a field survey
-    - Apply for an innovation call for projects
-  departements_en:
-    - name: City, Environment and Transport (VET)
-      url: http://www.enpc.fr/en/city-environment-transport
-      text: >
-        VET students are trained alongside the most respected research
-        laboratories and practitioners, and work on real commissions for
-        landmark institutions and think tanks: the Ministry for the Ecological
-        Transition, Paris 2024, The Shift Project, France Stratégie.
-  etudes_en:
-    - client: For a strategy consulting firm
-      title: Data collection and analysis
-      etudiants: 10 students
-      duree: 5 weeks
-      besoin: >
-        This sustainable development strategy consultancy was bidding for a
-        project management support contract on refuelling needs among logistics
-        professionals across the Greater Paris metropolitan area. It called on
-        Ponts Études Projets for a data collection and analysis phase, carried
-        out with individuals working in the logistics zones concerned.
-      objet:
-        - Administering questionnaires
-        - Analysing the results
-    - client: For a French metropolitan authority
-      title: Rolling out kerbside recycling
-      etudiants: 2 students
-      duree: 16 weeks
-      besoin: >
-        Building an action plan for waste management in public spaces.
-      objet:
-        - >
-          Baseline review: analysis of the situation, meetings with urban
-          cleanliness stakeholders, an engineer's critical look at the equipment
-          and processes in place
-        - >
-          Benchmarking of urban recycling rollouts — cost, feasibility within the
-          local social and urban landscape, durability of the solutions
-        - >
-          Action plan: rationale for the choices made, communication and
-          awareness recommendations, performance indicators, optimisation of
-          human and material resources
-      apport: >
-        An outside view of the waste management plan, a tailored and
-        evidence-based proposal, and advice on optimising the city's resources.
-    - client: For a French metropolitan authority
-      title: Urban development strategy
-      etudiants: 3 students
-      duree: 8 weeks
-      besoin: >
-        Building an urban regeneration strategy to make the city more attractive
-        to target populations and businesses.
-      apport: >
-        An outside view of the city and how it works, and a thorough analysis of
-        its development needs, drawing on the expertise of the City, Environment
-        and Transport department.
-  img_src: img/competences/vet.jpg
-  img: vet.jpg
-  thumbnail: vet-thumbnail.jpg
-  alt: Chantier d'aménagement urbain
-  href: /services/transition-ecologique/
+# ---------------------------------------------------------------------------
+- title: Climat, Décarbonation &amp; Bilan Carbone
+  title_plain: Climat, Décarbonation et Bilan Carbone
+  title_en: Climate, Decarbonisation &amp; Carbon Footprint
+  slug: climat-decarbonation
+  color: 1f8a4c
+  tone: 1c3446
+  akteo: true
+  img_src: img/competences/climat.jpg
+  alt: Éoliennes au crépuscule
+  href: /services/climat-decarbonation/
+  href_en: /en/services/climat-decarbonation/
   lead: >
-    Solutions urbaines, territoriales et de mobilité au service de la
-    transition écologique.
+    Bilans carbone certifiés, trajectoires de décarbonation et adaptation
+    au changement climatique.
+  lead_en: >
+    Certified carbon footprints, decarbonisation pathways and adaptation to
+    climate change.
   prestations:
-    - Faisabilité pour l'industrie et le génie civil
-    - Dimensionnement et calcul de structures
-    - Études thermiques
-    - Études bibliographiques
-    - Aménagement du territoire
-    - Conception et optimisation de processus
-  intro:
-    - >
-      L'École des Ponts, sous la tutelle du Ministère de la Transition écologique,
-      forme des étudiants sensibles aux enjeux climatiques et énergétiques. En
-      partenariat avec 12 laboratoires de recherche, elle développe des solutions
-      innovantes pour les villes durables, la mobilité et l'économie responsable.
-    - >
-      Vous êtes une collectivité, un aménageur, un promoteur immobilier, un
-      concessionnaire de réseau ou un opérateur de transport&nbsp;? Vous devez
-      transformer vos activités pour les adapter au changement climatique, en
-      limiter l'impact et répondre aux exigences de vos commanditaires&nbsp;?
-      Ponts Études Projets vous accompagne sur vos projets urbains, énergétiques,
-      d'eau et d'assainissement, d'écologie industrielle et de mobilité.
-  capacites:
-    - Analyser un contexte pour définir une stratégie urbaine ou territoriale
-    - Réaliser un benchmark ou une étude de marché
-    - Modéliser les impacts économiques et environnementaux de différentes options
-    - Bâtir un plan d'action, ses indicateurs et ses recommandations
-    - Mener des simulations et des études d'impact
-    - Conduire une consultation citoyenne ou une enquête de terrain
-    - Candidater à un appel à projet innovant
+    - Bilan Carbone® certifié Akteo (scopes 1, 2 et 3)
+    - Plans de décarbonation et trajectoires Net-Zero
+    - Analyses de cycle de vie et écoconception
+    - Résilience climatique des ouvrages
+  prestations_en:
+    - Akteo-certified Bilan Carbone® (scopes 1, 2 and 3)
+    - Decarbonisation plans and Net-Zero pathways
+    - Life cycle assessment and ecodesign
+    - Climate resilience of infrastructure
+  intro: >
+    Placée sous la tutelle du Ministère de la Transition écologique et associée
+    au cabinet certifié Akteo, Ponts Études Projets garantit des bilans et des
+    trajectoires de décarbonation rigoureux, auditables et directement conformes
+    aux exigences de la CSRD.
+  intro_en: >
+    Under the authority of the French Ministry for the Ecological Transition and
+    working with the certified consultancy Akteo, Ponts Études Projets delivers
+    rigorous, auditable carbon footprints and decarbonisation pathways that
+    comply directly with CSRD requirements.
+  axes:
+    - title: Mesurer
+      text: >
+        Un Bilan Carbone® complet sur les scopes 1, 2 et 3, certifié par Akteo,
+        complété au besoin par des analyses de cycle de vie multicritères et des
+        déclarations environnementales et sanitaires. Vous disposez d'un
+        diagnostic chiffré, opposable et prêt pour votre reporting extra-financier.
+    - title: Réduire
+      text: >
+        À partir de ce diagnostic, nous construisons votre plan de décarbonation
+        et votre trajectoire Net-Zero&nbsp;: leviers hiérarchisés, coûts,
+        indicateurs de suivi. Nous étudions aussi les filières de réemploi et la
+        valorisation des flux de matières pour réduire l'empreinte à la source.
+    - title: S'adapter
+      text: >
+        Diagnostics de résilience climatique et modélisation de la vulnérabilité
+        physique des ouvrages&nbsp;: nous identifions les aléas qui menacent vos
+        actifs et proposons les mesures d'adaptation adaptées à votre territoire.
+  axes_en:
+    - title: Measure
+      text: >
+        A full Bilan Carbone® across scopes 1, 2 and 3, certified by Akteo,
+        complemented where needed by multi-criteria life cycle assessments and
+        environmental product declarations. You get a quantified, defensible
+        baseline ready for your non-financial reporting.
+    - title: Reduce
+      text: >
+        From that baseline we build your decarbonisation plan and Net-Zero
+        pathway: prioritised levers, costs and tracking indicators. We also study
+        reuse channels and material-flow recovery to cut emissions at the source.
+    - title: Adapt
+      text: >
+        Climate resilience assessments and modelling of the physical
+        vulnerability of structures: we identify the hazards facing your assets
+        and recommend adaptation measures suited to your area.
   departements:
     - name: Ville, Environnement et Transport (VET)
       url: http://www.enpc.fr/ville-environnement-transport
@@ -133,508 +100,161 @@
         commande réelle pour des institutions et think tanks de référence&nbsp;:
         Ministère de la Transition écologique, Paris 2024, The Shift Project,
         France Stratégie.
+  departements_en:
+    - name: City, Environment and Transport (VET)
+      url: http://www.enpc.fr/en/city-environment-transport
+      text: >
+        VET students are trained alongside the most respected research
+        laboratories and practitioners, and work on real commissions for
+        landmark institutions and think tanks: the Ministry for the Ecological
+        Transition, Paris 2024, The Shift Project, France Stratégie.
   plaquettes:
-    - label: Plaquette Transition écologique
+    - label: Plaquette Climat &amp; Décarbonation
+      label_en: Climate &amp; Decarbonisation brochure
+      file: Plaquette_Climat_028.pdf
+    - label: Plaquette Ville, Environnement, Transport
+      label_en: City, Environment, Transport brochure
       file: Plaquette_VET_028.pdf
   etudes:
-    - client: Pour un cabinet de conseil en stratégie
-      title: Collecte et analyse de données
-      etudiants: 10 étudiants
-      duree: 5 semaines
-      besoin: >
-        Ce cabinet de conseil en stratégie de développement durable participe à un
-        appel d'offres d'assistance à maîtrise d'ouvrage relatif à l'étude du besoin
-        en avitaillement des professionnels de la logistique pour la métropole du
-        Grand Paris. Il fait appel à Ponts Études Projets pour une phase de collecte
-        et d'analyse de données auprès d'individus situés sur des zones logistiques
-        d'intérêt.
-      objet:
-        - Passation de questionnaires
-        - Analyse des résultats
-    - client: Pour un cabinet de conseil en stratégie
-      title: Optimisation territoriale
-      etudiants: 2 étudiants
-      duree: 7 semaines
-      besoin: >
-        Dans le cadre du même appel d'offres, le cabinet souhaite optimiser la
-        répartition des stations d'avitaillement sur le territoire en accord avec
-        les données de trafic. Ponts Études Projets développe un système permettant
-        d'analyser et de mettre à jour les connaissances sur les emplacements
-        actuels.
-      objet:
-        - Analyse des données existantes
-        - Développement du modèle d'optimisation du maillage géographique des stations
     - client: Pour une métropole française
-      title: Développement du tri sélectif hors foyers
+      title: Plan d'action pour le tri sélectif hors foyers
       etudiants: 2 étudiants
       duree: 16 semaines
       besoin: >
-        Mise en place d'un plan d'action de gestion des déchets sur la place publique.
+        Mettre en place un plan d'action de gestion des déchets sur la place
+        publique.
       objet:
         - >
-          État des lieux&nbsp;: analyse de la situation, rencontre des acteurs de la
-          propreté urbaine, regard critique d'ingénieur sur le matériel et les
-          procédés en place
+          État des lieux&nbsp;: analyse de la situation actuelle, rencontre des
+          acteurs de la propreté urbaine, regard critique d'ingénieur sur le
+          matériel et les procédés en place.
         - >
-          Benchmarking du déploiement du tri sélectif urbain — coût, faisabilité dans
-          le paysage social et urbain local, durabilité des solutions
+          Benchmark du déploiement du tri sélectif urbain&nbsp;: coût,
+          faisabilité dans le paysage social et urbain local, durabilité des
+          solutions.
         - >
           Plan d'action&nbsp;: justification des choix, recommandations de
           communication et de sensibilisation, indicateurs de performance,
-          optimisation des ressources humaines et matérielles
+          optimisation des ressources humaines et matérielles.
       apport: >
-        Un regard extérieur sur le plan de gestion des déchets, une proposition
-        personnalisée et argumentée, et des conseils sur l'optimisation des
-        ressources de la ville.
-      quote: >
-        Cette mission a été très enrichissante puisqu'elle m'a permis de découvrir
-        de façon concrète ce qu'est une mission de conseil — benchmarking, étude de
-        faisabilité, proposition technico-financière — au plus près des besoins d'un
-        acteur donné dans des domaines tels que l'aménagement et l'environnement.
-      quote_by: Julien Tramoni, VET 2023 en césure
-    - client: Pour une métropole française
-      title: Stratégie d'aménagement urbain
-      etudiants: 3 étudiants
-      duree: 8 semaines
-      besoin: >
-        Mise en place d'une stratégie de valorisation urbaine pour rendre la ville
-        plus attractive auprès d'une population et d'entreprises cibles.
-      apport: >
-        Un regard extérieur sur la ville et ses mécanismes, et une analyse poussée
-        de ses besoins d'aménagement grâce à l'expertise du département Ville
-        Environnement Transport.
-      quote: >
-        Les étudiants ont réalisé un travail efficace et ont proposé une vision
-        intéressante pour nos villes et nos territoires.
-      quote_by: Maire de la commune concernée
+        Un regard extérieur sur le plan de gestion des déchets, et une
+        proposition personnalisée et argumentée assortie de conseils pour
+        optimiser les ressources de la ville.
     - client: Pour un cabinet de private equity
-      title: Modèle d'émission de CO₂
-      etudiants: 2 étudiants
-      duree: 6 semaines
-      besoin: >
-        Développer un modèle d'évaluation des émissions en temps réel pour déterminer
-        la quantité de CO₂ émise sur une portion d'autoroute située au Portugal.
-    - client: Pour un expert en solutions énergétiques
-      title: Aménagements énergétiquement plus responsables
+      title: Modèle d'émissions de CO₂
       etudiants: 3 étudiants
       duree: 9 semaines
       besoin: >
-        Mener une étude approfondie des différents procédés existants visant à
-        inciter les entreprises à réaliser des aménagements d'économie d'énergie.
-        Pays étudiés&nbsp;: Suède, Belgique, Allemagne, Angleterre, Portugal,
-        Pays-Bas et Suisse.
-    - client: Pour une région économique majeure
-      title: Consultation citoyenne
-      etudiants: 11 étudiants
-      duree: 5 semaines
-      besoin: >
-        Dans un contexte de révision du schéma directeur pour y inclure une dimension
-        environnementale, la région a fait appel à PEP pour mener une consultation
-        citoyenne.
+        Évaluer en temps réel les émissions de CO₂ d'une portion d'autoroute
+        située au Portugal, actif du portefeuille du client.
       objet:
-        - Assurer une présence pour informer sur le schéma directeur
-        - Recueillir de manière proactive les avis et retours des citoyens
+        - >
+          Développement d'un modèle d'évaluation des émissions alimenté par les
+          données de trafic, pour quantifier le CO₂ émis sur la portion étudiée.
+  etudes_en:
+    - client: For a French metropolitan authority
+      title: Action plan for on-street recycling
+      etudiants: 2 students
+      duree: 16 weeks
+      besoin: >
+        Setting up an action plan for waste management in public spaces.
+      objet:
+        - >
+          Baseline review: analysis of the current situation, meetings with
+          urban cleanliness stakeholders, an engineer's critical look at the
+          equipment and processes in place.
+        - >
+          Benchmark of urban recycling rollouts: cost, feasibility within the
+          local social and urban landscape, durability of the solutions.
+        - >
+          Action plan: rationale for the choices, communication and awareness
+          recommendations, performance indicators, optimisation of human and
+          material resources.
       apport: >
-        Le dynamisme des étudiants et leur connaissance du sujet ont facilité la
-        libération de la parole des populations interrogées.
-    - client: Pour un opérateur d'infrastructures de transport
-      title: Transit de camions en mer du Nord
+        An outside view of the waste management plan, and a tailored, reasoned
+        proposal with advice on optimising the city's resources.
+    - client: For a private equity firm
+      title: CO₂ emissions model
+      etudiants: 3 students
+      duree: 9 weeks
       besoin: >
-        Déterminer les indicateurs permettant d'estimer en temps réel le nombre de
-        camions empruntant la voie maritime en mer du Nord.
+        Assessing, in real time, the CO₂ emissions of a stretch of motorway in
+        Portugal held in the client's portfolio.
+      objet:
+        - >
+          Development of an emissions model fed by traffic data to quantify the
+          CO₂ emitted on the stretch under study.
 
-- title: Transformation digitale
-  title_plain: Transformation digitale
-  slug: transformation-digitale
-  title_en: Digital transformation
-  lead_en: >
-    AI, data and flow optimisation serving the performance of your processes.
-  intro_en:
-    - >
-      Innovation guides our work with companies as we support them through their
-      digital and industrial transformation. Drawing on the Mathematical and
-      Computer Engineering and Industrial Engineering departments, we mobilise
-      advanced skills in AI, big data, computer vision and supply chain to
-      optimise your processes and improve your agility.
-    - >
-      An attractive, functional website and software that is easy to pick up both
-      change how you handle your day-to-day problems. We work on the technical
-      building blocks as much as on the organisation of the flows around them.
-  capacites_en:
-    - Software and interface development (Java, C++, Fortran…)
-    - Design and build of websites and mobile applications
-    - Image processing, computer vision and artificial intelligence
-    - Building and updating databases (Excel, Access…)
-    - Automation and overhaul of business tools
-    - Process design and optimisation, supply chain mapping
-    - Benchmarks, simulations and market studies
-    - Action plans and assessments
-  departements_en:
-    - name: Mathematical and Computer Engineering (IMI)
-      url: http://www.enpc.fr/en/mathematical-and-computer-engineering
-      text: >
-        The IMI programme is devoted to programming, with outstanding training in
-        mathematics and statistics. The school is also home to one of the finest
-        computer science laboratories in France, the Imagine laboratory.
-    - name: Industrial Engineering (GI)
-      url: http://www.enpc.fr/en/industrial-engineering
-      text: >
-        The Industrial Engineering department trains specialists in supply chain,
-        industrial systems organisation and disruptive innovation, supported by
-        the d.school, a design thinking institution sponsored by Stanford
-        University.
-  etudes_en:
-    - client: For a French government ministry
-      title: Specifications for a data management and storage platform
-      etudiants: 2 students
-      duree: 10 weeks
-      besoin: >
-        The Defence and Security Senior Officer's Department runs a monitoring
-        and alert centre that receives and processes large volumes of data every
-        day, data also handled in parallel by other directorates-general. The
-        ministry needed to centralise and rationalise how it is managed.
-      objet:
-        - Secure data submission and storage
-        - Data processing and sorting
-        - Analysis and visualisation
-        - Data reuse
-        - >
-          Flexibility, responsiveness and resilience of the platform, whose
-          purpose includes improving crisis management processes
-    - client: For the City of Paris
-      title: Extracting data from scanned identity documents
-      etudiants: 3 students
-      duree: 17 weeks
-      besoin: >
-        With more than two million residents, the City of Paris receives a large
-        volume of documents every year. It wanted an alternative to manual
-        processing, and turned to École des Ponts students for their skills in
-        image recognition and processing.
-      objet:
-        - >
-          Development of a prototype website, usable on desktop and smartphone,
-          for scanning an identity card or passport
-        - Display of the useful information extracted from the scanned document
-    - client: For a world leader in cosmetics
-      title: Simplifying the product portfolio
-      etudiants: 2 students
-      duree: 11 weeks
-      besoin: >
-        The company holds a portfolio of 14,000 references in Europe, a source of
-        production and organisational costs and of inertia. The objective was to
-        improve three factors: cost, responsiveness and sustainability.
-      objet:
-        - >
-          Map the impacts of simplifying the catalogue within the plant and its
-          processes
-        - >
-          Build a comprehensive, quantified assessment tool for those impacts,
-          able to show in real time which references to discontinue
-        - Bring a fresh view of the market and tailored solutions
-  img_src: img/competences/imi.jpg
-  img: imi.jpg
-  thumbnail: imi-thumbnail.jpg
-  alt: Écran de code et de données
-  href: /services/transformation-digitale/
+# ---------------------------------------------------------------------------
+- title: Marché, Usages &amp; Stratégie
+  title_plain: Marché, Usages et Stratégie
+  title_en: Markets, Users &amp; Strategy
+  slug: marche-strategie
+  color: d4770c
+  tone: 263f55
+  img_src: img/competences/marche.jpg
+  alt: Silhouette face à une ville vue d'en haut
+  href: /services/marche-strategie/
+  href_en: /en/services/marche-strategie/
   lead: >
-    IA, data et optimisation des flux au service de la performance de vos
-    processus.
-  prestations:
-    - Simulation et conception de produits
-    - Développement de logiciels et d'interfaces
-    - Conception et réalisation de sites internet
-    - Études de marché
-    - Bases de données (Excel, Access…)
-  intro:
-    - >
-      L'innovation guide notre engagement auprès des entreprises pour les
-      accompagner dans leur transformation digitale et industrielle. Grâce à
-      l'expertise des départements d'Ingénierie Mathématique et Informatique et de
-      Génie Industriel, nous mobilisons des compétences avancées en IA, Big Data,
-      Computer Vision et Supply Chain afin d'optimiser vos processus et d'améliorer
-      votre agilité.
-    - >
-      Un site web attrayant et fonctionnel comme un logiciel simple à prendre en
-      main changent la façon dont vous gérez vos problématiques. Nous intervenons
-      aussi bien sur la brique technique que sur l'organisation des flux qui
-      l'entoure.
-  capacites:
-    - Développement de logiciels et d'interfaces (Java, C++, Fortran…)
-    - Conception et réalisation de sites internet et d'applications mobiles
-    - Traitement d'image, computer vision et intelligence artificielle
-    - Réalisation et mise à jour de bases de données (Excel, Access…)
-    - Automatisation et refonte d'outils métier
-    - Conception ou optimisation de process, mapping de supply chain
-    - Benchmarks, simulations et études de marché
-    - Plans d'actions et évaluations
-  departements:
-    - name: Ingénierie Mathématique et Informatique (IMI)
-      url: http://www.enpc.fr/ingenierie-mathematique-et-informatique
-      text: >
-        Le cursus IMI est entièrement dédié à l'apprentissage de la programmation,
-        avec une formation d'excellence en mathématiques et statistiques. L'École
-        abrite par ailleurs l'un des meilleurs laboratoires d'informatique de
-        France, le laboratoire Imagine.
-    - name: Génie Industriel (GI)
-      url: http://www.enpc.fr/genie-industriel
-      text: >
-        Le département Génie Industriel forme des spécialistes de la supply chain,
-        de l'organisation des systèmes industriels et de l'innovation de rupture,
-        avec le soutien de la d.school, établissement de Design Thinking sponsorisé
-        par l'Université de Stanford.
-  plaquettes:
-    - label: Plaquette Informatique &amp; Data
-      file: Plaquette_IMI_028.pdf
-    - label: Plaquette Génie Industriel
-      file: Plaquette_GI_028.pdf
-  etudes:
-    - client: Pour un ministère français
-      title: Spécifications d'une plateforme de gestion et de stockage de données
-      etudiants: 2 étudiants
-      duree: 10 semaines
-      besoin: >
-        Le Service du Haut Fonctionnaire de Défense et de Sécurité abrite un centre
-        de veille et d'alerte qui reçoit et traite quotidiennement une grande
-        quantité de données, également traitées en parallèle par d'autres directions
-        générales. Le Ministère exprime un besoin de centralisation et de
-        rationalisation de la gestion de ces données.
-      objet:
-        - Dépôt et stockage des données de façon sécurisée
-        - Traitement et tri des données
-        - Analyse et visualisation
-        - Réutilisation des données
-        - >
-          Flexibilité, réactivité et résilience de la plateforme, qui a notamment
-          pour vocation d'améliorer les processus de gestion de crise
-    - client: Pour la Mairie de Paris
-      title: Extraction de données à partir de scans de pièces d'identité
-      etudiants: 3 étudiants
-      duree: 17 semaines
-      besoin: >
-        Avec plus de 2 millions d'habitants, la Mairie de Paris reçoit une quantité
-        abondante de documents chaque année. La municipalité souhaite une alternative
-        au traitement manuel en faisant appel aux compétences des étudiants des Ponts
-        en reconnaissance et traitement de l'image.
-      objet:
-        - >
-          Développement d'un site web prototype, accessible sur poste fixe comme sur
-          smartphone, permettant de scanner une carte d'identité ou un passeport
-        - Affichage des informations utiles tirées du document scanné
-    - client: Pour un leader mondial des produits cosmétiques
-      title: Simplification du portefeuille de produits
-      etudiants: 2 étudiants
-      duree: 11 semaines
-      besoin: >
-        L'entreprise possède un portefeuille de 14 000 références en Europe, source
-        de coûts productifs et organisationnels et d'inertie. L'objectif est
-        d'améliorer trois facteurs&nbsp;: les coûts, la réactivité et la durabilité.
-      objet:
-        - >
-          Cartographier les impacts de la simplification du catalogue au sein de
-          l'usine et de ses processus
-        - >
-          Réaliser un outil d'évaluation exhaustive et chiffrée de ces impacts,
-          permettant d'évaluer en temps réel quelles références supprimer
-        - Apporter un regard nouveau sur le marché et des solutions personnalisées
-    - client: Pour un bureau d'études en ingénierie
-      title: Optimisation de l'assignation d'appels d'offres
-      etudiants: 2 étudiants
-      duree: 10 semaines
-      besoin: >
-        Le client fait de l'assistance à maîtrise d'ouvrage sur des projets
-        d'infrastructures et doit passer des appels d'offres de marchés de travaux.
-        Avec 95 chantiers en cours et 37 nouveaux, le traitement manuel des réponses
-        est lourd et chronophage.
-      objet:
-        - >
-          Développer un programme modélisant l'évaluation des offres comme un système
-          d'optimisation sous contrainte
-        - >
-          Obtenir la combinaison la moins chère d'entreprises capables de réaliser
-          les lots
-    - client: Pour une coopérative laitière
-      title: Intelligence artificielle et maintenance industrielle
-      etudiants: 2 étudiants
-      duree: 15 semaines
-      besoin: >
-        Les importants équipements industriels de l'entreprise nécessitent une
-        maintenance régulière et coûteuse. Le client souhaite un POC autour de
-        l'intelligence artificielle pour optimiser la fréquence des opérations de
-        maintenance, sa production et ses coûts.
-      objet:
-        - >
-          Donner une vision claire de ce que l'IA peut améliorer dans la gestion de
-          la maintenance industrielle
-        - >
-          Permettre une prise de décision sur l'opportunité de lancer un projet
-          débouchant sur un Proof of Concept
-    - client: Pour un leader des produits verriers
-      title: Mapping d'une supply chain
-      etudiants: 2 étudiants
-      duree: 6 semaines
-      besoin: >
-        Le client souhaite cartographier sa supply chain afin de connaître les
-        procédures business et la durée de chacune des étapes de la vie d'un produit,
-        entre la prise de commande et la livraison, en distinguant ses deux grandes
-        familles de produits.
-      objet:
-        - Mapping de la supply chain
-        - Document expliquant la lecture du mapping
-    - client: Pour un opérateur foncier public
-      title: Déploiement d'un logiciel de gestion de projets d'aménagement
-      etudiants: 2 étudiants
-      duree: 4 semaines
-      besoin: >
-        Intégrer Gesprojet, logiciel de gestion de projets d'aménagement, aux
-        processus internes du client.
-      objet:
-        - Intégrer les données existantes dans le logiciel
-        - >
-          Finaliser son déploiement en assurant son efficacité et sa bonne prise en
-          main par les utilisateurs
-    - client: Pour une banque privée
-      title: Mise à jour des systèmes informatiques
-      etudiants: 1 étudiant
-      duree: 4 semaines
-      besoin: >
-        La banque souhaite améliorer ses outils informatiques, actuellement très peu
-        automatisés.
-      objet:
-        - Automatiser le modèle de plan d'activité grâce à des macros et formules Excel
-        - Simplifier au maximum son utilisation
-    - client: Pour la chaire d'une grande école d'ingénieurs
-      title: Questionnaire miroir et analyse
-      etudiants: 2 étudiants
-      duree: 5 semaines
-      besoin: >
-        La chaire Supply Chain cherche à analyser la perception et les attentes des
-        étudiants autour des métiers de la supply chain, puis à confronter ces
-        résultats au vécu des professionnels des quatre partenaires industriels de la
-        chaire.
-      objet:
-        - Double questionnaire en ligne
-        - Synthèse des analyses des réponses
-
-- title: Stratégie &amp; Aide à la décision
-  title_plain: Stratégie et Aide à la décision
-  slug: strategie-decision
-  title_en: Strategy &amp; decision support
+    Études de marché, enquêtes terrain et stratégie pour valider un marché et
+    devancer la concurrence.
   lead_en: >
-    Economics, finance and data analysis to inform your decisions.
-  intro_en:
-    - >
-      The school has always trained experts in finance, economics and
-      management. Recognised notably through the Paris School of Economics and
-      Jean Tirole (2014 Nobel laureate), it offers well-established expertise in
-      business planning, market studies, strategy consulting and economic
-      analysis.
-    - >
-      Its international outlook — 15 languages spoken and 40% international
-      students — allows it to offer its services, technical translation
-      included, in a wide range of languages.
-  capacites_en:
-    - Data analysis and econometrics
-    - Highly technical market studies
-    - Business plan development
-    - Resource management and optimisation
-    - Benchmarking and strategy consulting
-    - Opinion gathering, field surveys and territorial mapping
-    - Technical translation in more than 15 languages
-  departements_en:
-    - name: Economics, Management and Finance (SEGF)
-      url: http://www.enpc.fr/en/economics-management-and-finance
-      text: >
-        The SEGF department trains engineer-managers able to combine engineering
-        science, economics and finance to create and manage complex projects:
-        project financing, risk management, economics and econometrics within
-        public institutions, research centres and strategy departments.
-    - name: Languages and Cultures
-      url: http://www.enpc.fr/en/languages-and-cultures
-      text: >
-        Every École des Ponts student takes at least two foreign languages and
-        spends a semester abroad. Our engineering training guarantees a sound
-        grasp of technical terms and faithful translation.
-  etudes_en:
-    - client: For a territorial public authority
-      title: Strategy development and opinion gathering
-      etudiants: 61 students
-      duree: 32 weeks
-      besoin: >
-        As part of its action plan, the authority wanted to build public
-        wastewater networks in streets that had none, in order to reduce
-        discharges into the neighbouring river and clean it up. It called on PEP
-        to inform and engage residents of the streets concerned.
-      objet:
-        - >
-          Analyse the technical, environmental and political situation of
-          wastewater treatment on private property
-        - Develop a sound strategy and a compelling message for residents
-        - Meet residents through door-to-door questionnaires
-        - Summarise and analyse the opinions gathered
-    - client: For an inter-municipal urban authority
-      title: Mapping the retail offer
-      etudiants: 3 students
-      duree: 8 weeks
-      besoin: >
-        The metropolitan authority wanted to map its retail offer with a view to
-        further development.
-      objet:
-        - >
-          Map the existing offer, highlighting the categories of retail that are
-          missing
-        - >
-          Engage with the metropolitan area's stakeholders — residents, small
-          retailers, elected officials, retail association chairs
-        - >
-          Take stock of the measures adopted by three metropolitan areas that are
-          further ahead on retail policy
-    - client: For a renewable energy solutions designer
-      title: Benchmark and strategy consulting
-      etudiants: 3 students
-      duree: 8 weeks
-      besoin: >
-        Against a backdrop of energy crisis, the company offers solutions such as
-        wind turbines to people living in harsh climates, to support water and
-        energy independence in those regions. The client wanted an outside view
-        and a fresh perspective on its new turbine.
-      objet:
-        - >
-          Hold a discussion on how the turbine could be improved with the
-          company's experts
-        - >
-          Present a detailed report: how it works, technical advantages and
-          drawbacks, development history, areas for improvement and innovative
-          solutions
-  img_src: img/competences/segf.jpg
-  img: segf.jpg
-  thumbnail: segf-thumbnail.jpg
-  alt: Salle de marché
-  href: /services/strategie-decision/
-  lead: >
-    Économie, finance et analyse de données pour éclairer vos décisions.
+    Market research, field surveys and strategy to validate a market and stay
+    ahead of the competition.
   prestations:
-    - Économétrie
-    - Élaboration de business plan
-    - Gestion et optimisation de ressources
-    - Traduction technique
-  intro:
-    - >
-      L'École forme depuis toujours des experts en finance, économie et management.
-      Reconnue notamment à travers la Paris School of Economics et Jean Tirole
-      (prix Nobel 2014), elle offre un savoir-faire réputé en business plan, études
-      de marché, conseil stratégique et analyse économique.
-    - >
-      Son ouverture internationale — 15 langues parlées et 40&nbsp;% d'élèves
-      étrangers — lui permet de proposer ses services, y compris la traduction
-      technique, dans de nombreuses langues.
-  capacites:
-    - Analyse de données et économétrie
-    - Étude de marché à haut niveau de technicité
-    - Élaboration de business plan
-    - Gestion et optimisation de ressources
-    - Benchmark et conseil en stratégie
-    - Collecte d'avis, enquêtes de terrain et cartographie territoriale
-    - Traduction technique dans plus de 15 langues
+    - Études de marché et dimensionnement (TAM, SAM, SOM)
+    - Benchmark concurrentiel et modèles économiques
+    - Enquêtes terrain et concertation citoyenne
+    - Business plans et stratégie de mise sur le marché
+  prestations_en:
+    - Market studies and sizing (TAM, SAM, SOM)
+    - Competitive benchmarking and business models
+    - Field surveys and public consultation
+    - Business plans and go-to-market strategy
+  intro: >
+    En combinant recherche documentaire approfondie et capacité de déploiement
+    d'enquêtes terrain directes, nous apportons aux directions générales et
+    marketing la visibilité indispensable pour valider un marché et devancer la
+    concurrence.
+  intro_en: >
+    By combining in-depth desk research with the capacity to deploy field
+    surveys directly, we give executive and marketing teams the visibility they
+    need to validate a market and stay ahead of the competition.
+  axes:
+    - title: Comprendre le marché
+      text: >
+        Études de marché quantitatives et dimensionnement précis du potentiel
+        (TAM, SAM, SOM), benchmark des offres, des positionnements prix et des
+        modèles économiques concurrents, veille et analyse prospective des
+        ruptures sectorielles.
+    - title: Aller sur le terrain
+      text: >
+        Questionnaires en face-à-face sur chantiers, en gare ou en point de
+        vente, entretiens qualitatifs et focus groups, enquêtes riverains et
+        concertation citoyenne pour les grands projets. Notre vivier d'élèves
+        nous permet de mobiliser une équipe nombreuse en quelques jours.
+    - title: Décider et lancer
+      text: >
+        Baromètres d'image et de satisfaction, cartographie des parcours clients,
+        puis élaboration de business plans stratégiques et de plans de mise sur
+        le marché.
+  axes_en:
+    - title: Understand the market
+      text: >
+        Quantitative market studies and precise sizing of potential (TAM, SAM,
+        SOM), benchmarking of competing offers, price positioning and business
+        models, and forward-looking analysis of sector disruptions.
+    - title: Go into the field
+      text: >
+        Face-to-face questionnaires on building sites, at stations or points of
+        sale, in-depth interviews and focus groups, resident surveys and public
+        consultation for major projects. Our pool of students lets us field a
+        large team within days.
+    - title: Decide and launch
+      text: >
+        Image and satisfaction barometers, customer journey mapping, then
+        strategic business plans and go-to-market plans.
   departements:
     - name: Sciences Économiques, Gestion, Finance (SEGF)
       url: http://www.enpc.fr/sciences-economiques-gestion-finance
@@ -644,15 +264,35 @@
         complexes&nbsp;: financement de projets, gestion des risques, économie et
         économétrie au sein d'institutions publiques, de centres de recherche et de
         directions stratégiques.
-    - name: Langues et Cultures
-      url: http://www.enpc.fr/langues-et-cultures
+    - name: Génie Industriel (GI)
+      url: http://www.enpc.fr/genie-industriel
       text: >
-        Chaque élève des Ponts suit au moins deux langues étrangères et passe un
-        semestre à l'étranger. Notre formation d'ingénieur garantit une bonne
-        compréhension des termes techniques et la fidélité de la traduction.
+        Le département Génie Industriel forme des spécialistes de la supply chain,
+        de l'organisation des systèmes industriels, du marketing et de
+        l'innovation de rupture, avec le soutien de la d.school, établissement de
+        Design Thinking sponsorisé par l'Université de Stanford.
+  departements_en:
+    - name: Economics, Management and Finance (SEGF)
+      url: http://www.enpc.fr/en/economics-management-and-finance
+      text: >
+        The SEGF department trains engineer-managers able to combine engineering
+        science, economics and finance to create and manage complex projects:
+        project financing, risk management, economics and econometrics within
+        public institutions, research centres and strategy departments.
+    - name: Industrial Engineering (GI)
+      url: http://www.enpc.fr/en/industrial-engineering
+      text: >
+        The Industrial Engineering department trains specialists in supply chain,
+        industrial systems organisation, marketing and disruptive innovation,
+        supported by the d.school, a design thinking institution sponsored by
+        Stanford University.
   plaquettes:
-    - label: Plaquette Stratégie &amp; Aide à la décision
-      file: Plaquette_SEGF_028.pdf
+    - label: Plaquette Marché &amp; Stratégie
+      label_en: Markets &amp; Strategy brochure
+      file: Plaquette_Marche_028.pdf
+    - label: Plaquette Génie Industriel
+      label_en: Industrial Engineering brochure
+      file: Plaquette_GI_028.pdf
   etudes:
     - client: Pour un établissement public territorial
       title: Élaboration d'une stratégie et collecte d'avis
@@ -660,178 +300,307 @@
       duree: 32 semaines
       besoin: >
         Dans le cadre de son plan d'action, la collectivité souhaite créer des
-        réseaux publics d'eaux usées dans les rues qui n'en sont pas équipées, afin
-        de réduire les rejets dans la rivière avoisinante et de la dépolluer. Elle a
-        fait appel à PEP pour informer et mobiliser les habitants des rues cibles.
+        réseaux publics d'eaux usées dans les rues de ses communes qui n'en sont
+        pas équipées, afin de réduire les rejets dans la rivière voisine et de la
+        dépolluer. Elle a fait appel à PEP pour informer et mobiliser les
+        habitants des rues concernées.
       objet:
         - >
           Analyser la situation technique, environnementale et politique de
-          l'assainissement des eaux usées sur propriétés privées
-        - Élaborer une stratégie pertinente et un discours impactant pour la population
-        - Aller à la rencontre des habitants par questionnaires en porte-à-porte
-        - Synthétiser et analyser les avis recueillis
+          l'assainissement des eaux usées sur les propriétés privées.
+        - Élaborer une stratégie et un discours adaptés à la population.
+        - Aller à la rencontre des habitants par un questionnaire en porte-à-porte.
+        - Synthétiser et analyser les avis recueillis.
     - client: Pour une collectivité urbaine intercommunale
       title: Cartographie de l'offre commerciale
       etudiants: 3 étudiants
       duree: 8 semaines
       besoin: >
-        La métropole souhaite cartographier son offre commerciale dans une optique de
-        développement.
+        La métropole souhaite cartographier son offre commerciale dans une
+        optique de développement.
       objet:
         - >
-          Réaliser une cartographie de l'offre existante mettant en avant les
-          typologies de commerces manquants
+          Cartographier l'offre commerciale existante en faisant ressortir les
+          typologies de commerces manquantes.
         - >
-          Interagir avec les acteurs de la métropole — citoyens, petits commerces,
-          élus, présidents d'associations de commerçants
+          Interroger les acteurs de la métropole&nbsp;: citoyens, petits
+          commerces, élus, présidents d'associations de commerçants.
         - >
-          Inventorier les mesures prises par 3 métropoles avancées sur la question de
-          l'offre commerciale
+          Recenser les mesures prises par trois métropoles avancées sur la
+          question de l'offre commerciale.
+  etudes_en:
+    - client: For a public territorial body
+      title: Strategy design and resident consultation
+      etudiants: 61 students
+      duree: 32 weeks
+      besoin: >
+        As part of its action plan, the authority wants to build public
+        wastewater networks in the streets of its municipalities that lack them,
+        to reduce discharges into the nearby river and clean it up. It asked PEP
+        to inform and engage the residents of the streets concerned.
+      objet:
+        - >
+          Analyse the technical, environmental and political situation of
+          wastewater treatment on private properties.
+        - Design a strategy and messaging suited to the population.
+        - Meet residents through a door-to-door questionnaire.
+        - Summarise and analyse the views collected.
+    - client: For an intermunicipal urban authority
+      title: Mapping the retail offer
+      etudiants: 3 students
+      duree: 8 weeks
+      besoin: >
+        The metropolitan area wants to map its retail offer with a view to
+        developing it.
+      objet:
+        - >
+          Map the existing retail offer and highlight the types of shops that
+          are missing.
+        - >
+          Interview local stakeholders: residents, small businesses, elected
+          officials, heads of traders' associations.
+        - >
+          Review the measures taken by three leading metropolitan areas on
+          their retail offer.
+
+# ---------------------------------------------------------------------------
+- title: Études d'Impact &amp; Économie Quantitative
+  title_plain: Études d'Impact et Économie Quantitative
+  title_en: Impact Studies &amp; Quantitative Economics
+  slug: impact-economie
+  color: 8a1538
+  tone: 3a2733
+  img_src: img/competences/impact.jpg
+  alt: Carrefour animé d'une grande ville
+  href: /services/impact-economie/
+  href_en: /en/services/impact-economie/
+  lead: >
+    Analyses coûts-bénéfices, économétrie et évaluation socio-économique de vos
+    investissements.
+  lead_en: >
+    Cost-benefit analysis, econometrics and socio-economic appraisal of your
+    investments.
+  prestations:
+    - Études d'impact socio-économique
+    - Analyses coûts-bénéfices d'infrastructures
+    - Modélisation économétrique et politiques tarifaires
+    - Modélisation financière et rentabilité
+  prestations_en:
+    - Socio-economic impact studies
+    - Cost-benefit analysis of infrastructure
+    - Econometric modelling and pricing policy
+    - Financial modelling and returns
+  intro: >
+    Héritière de la tradition d'ingénierie économique des Ponts et liée à la
+    recherche de pointe de la Paris School of Economics (PSE), notre approche
+    monétarise rigoureusement la valeur créée et chiffre l'impact global de vos
+    investissements.
+  intro_en: >
+    Drawing on the École des Ponts tradition of engineering economics and linked
+    to cutting-edge research at the Paris School of Economics (PSE), our approach
+    rigorously monetises the value created and quantifies the overall impact of
+    your investments.
+  axes:
+    - title: Évaluer les projets
+      text: >
+        Analyses coûts-bénéfices pour arbitrer entre investissements publics et
+        d'infrastructures, évaluation socio-économique préalable et ex post de
+        projets de transport et d'aménagement.
+    - title: Chiffrer les impacts
+      text: >
+        Études d'impact socio-économique et valorisation monétaire des
+        externalités environnementales et sociétales&nbsp;; diagnostics
+        d'impact territorial, de désenclavement et d'effets sur l'emploi local.
+    - title: Modéliser
+      text: >
+        Modélisation économétrique avancée, élasticité de la demande et
+        stress-testing de politiques tarifaires, modélisation financière sur
+        mesure et analyse de rentabilité économique et sociale.
+  axes_en:
+    - title: Appraise projects
+      text: >
+        Cost-benefit analyses to decide between public and infrastructure
+        investments, and ex-ante and ex-post socio-economic appraisal of
+        transport and urban development projects.
+    - title: Quantify impacts
+      text: >
+        Socio-economic impact studies and monetary valuation of environmental
+        and social externalities; assessments of territorial impact, improved
+        access and effects on local employment.
+    - title: Model
+      text: >
+        Advanced econometric modelling, demand elasticity and stress-testing of
+        pricing policies, bespoke financial modelling and analysis of economic
+        and social returns.
+  departements:
+    - name: Sciences Économiques, Gestion, Finance (SEGF)
+      url: http://www.enpc.fr/sciences-economiques-gestion-finance
+      text: >
+        Le département SEGF forme des ingénieurs-managers capables de combiner
+        sciences de l'ingénieur, économie et finance pour créer et gérer des projets
+        complexes&nbsp;: financement de projets, gestion des risques, économie et
+        économétrie au sein d'institutions publiques, de centres de recherche et de
+        directions stratégiques.
+    - name: Ville, Environnement et Transport (VET)
+      url: http://www.enpc.fr/ville-environnement-transport
+      text: >
+        Les élèves du département VET sont formés à l'économie des transports et
+        de l'aménagement au contact des laboratoires de recherche et des
+        praticiens les plus réputés, et sont mis en situation de commande réelle
+        pour des institutions de référence.
+  departements_en:
+    - name: Economics, Management and Finance (SEGF)
+      url: http://www.enpc.fr/en/economics-management-and-finance
+      text: >
+        The SEGF department trains engineer-managers able to combine engineering
+        science, economics and finance to create and manage complex projects:
+        project financing, risk management, economics and econometrics within
+        public institutions, research centres and strategy departments.
+    - name: City, Environment and Transport (VET)
+      url: http://www.enpc.fr/en/city-environment-transport
+      text: >
+        VET students are trained in transport and urban development economics
+        alongside the most respected research laboratories and practitioners,
+        and work on real commissions for landmark institutions.
+  plaquettes:
+    - label: Plaquette Impact &amp; Économie
+      label_en: Impact &amp; Economics brochure
+      file: Plaquette_Impact_028.pdf
+    - label: Plaquette Sciences Économiques, Gestion, Finance
+      label_en: Economics, Management, Finance brochure
+      file: Plaquette_SEGF_028.pdf
+  etudes:
     - client: Pour un concepteur de solutions d'énergies renouvelables
       title: Benchmark et conseil en stratégie
       etudiants: 3 étudiants
       duree: 8 semaines
       besoin: >
-        Dans un contexte de crise énergétique, l'entreprise propose des solutions
-        comme les éoliennes à ceux qui vivent dans des conditions climatiques
-        difficiles, pour favoriser l'indépendance en eau et en énergie de ces
-        régions. Le client souhaite un avis extérieur et un regard innovant sur sa
-        nouvelle éolienne.
+        Dans un contexte de crise énergétique, l'entreprise propose des
+        solutions comme les éoliennes à des populations vivant dans des
+        conditions climatiques difficiles, pour favoriser leur indépendance en
+        eau et en énergie. Elle souhaite un avis extérieur et un regard
+        innovant sur sa nouvelle éolienne.
       objet:
         - >
-          Mener une discussion sur les axes d'amélioration de l'éolienne avec les
-          experts de l'entreprise
+          Mener avec les experts de l'entreprise une discussion sur les axes
+          d'amélioration de l'éolienne.
         - >
-          Présenter un rapport détaillé&nbsp;: fonctionnement, avantages et
-          inconvénients techniques, historique de développement, axes d'amélioration
-          et solutions innovantes
-    - client: Pour un cabinet de conseil en infrastructure
-      title: Choix technologiques d'une plateforme web de tarification
-      etudiants: 1 étudiant
-      duree: 8 semaines
+          Remettre un rapport détaillé&nbsp;: fonctionnement, avantages et
+          inconvénients techniques, historique du développement, axes
+          d'amélioration et solutions innovantes aux problèmes rencontrés.
+    - client: Pour une région économique majeure
+      title: Consultation citoyenne
+      etudiants: 11 étudiants
+      duree: 5 semaines
       besoin: >
-        Le cabinet propose une aide à la tarification de l'électricité vendue sous
-        forme d'outil Excel, et souhaite la transformer en plateforme web. La
-        plateforme devant être développée par un prestataire externe, le cabinet doit
-        se renseigner sur les options technologiques disponibles.
+        Dans le cadre de la révision de son schéma directeur pour y intégrer une
+        dimension environnementale, la région a fait appel à PEP pour mener une
+        consultation citoyenne.
       objet:
-        - Rechercher les solutions technologiques adaptées au développement
-        - >
-          Étudier les avantages, inconvénients et étapes d'implémentation de chaque
-          solution
-
-- title: Génie Mécanique &amp; Construction
-  title_plain: Génie Mécanique et Construction
-  slug: genie-mecanique-construction
-  title_en: Mechanical engineering &amp; construction
-  lead_en: >
-    The technical excellence of École des Ponts serving your structures and
-    your processes.
-  intro_en:
-    - >
-      The Civil Engineering &amp; Construction and Mechanical Engineering &amp;
-      Materials departments embody the technical excellence of École des Ponts.
-      The first trains experts in project management, site organisation, design
-      and innovation. The second prepares engineers to master the tools of
-      mechanics while addressing today's challenges.
-    - >
-      Together they offer the key skills to support the transformation of
-      infrastructure and industrial processes — from structural calculation to
-      compliance checking, through to manufacturing and testing.
-  capacites_en:
-    - Feasibility studies for industry and civil engineering
-    - 'Engineering: structural sizing and calculation'
-    - Thermal studies and simulations
-    - Material cost studies
-    - Standards reviews and technical documentation
-    - Literature and regulatory reviews
-    - Design, manufacturing and calibration testing
-  departements_en:
-    - name: Civil Engineering and Construction (GCC)
-      url: http://www.enpc.fr/en/civil-engineering-and-construction
-      text: >
-        A traditional pillar of École des Ponts, the department trains students
-        in project management, site organisation, design and the development of
-        new techniques. It works closely with three research laboratories: the
-        Navier laboratory, IFSTTAR-UGE and the GSA laboratory of the
-        Paris-Malaquais School of Architecture.
-    - name: Mechanical Engineering and Materials (GMM)
-      url: http://www.enpc.fr/en/mechanical-engineering-and-materials
-      text: >
-        The department sets out to train research and design engineers able to
-        master the concepts and tools of mechanics, to see projects through, and
-        aware of the challenges of the ecological transition and
-        reindustrialisation.
+        - Assurer une présence sur le terrain pour informer sur le schéma directeur.
+        - Recueillir de manière proactive les avis et retours des citoyens.
+      apport: >
+        Le dynamisme des étudiants et leur connaissance du sujet ont facilité la
+        libération de la parole des populations interrogées.
   etudes_en:
-    - client: For an engineering consultancy
-      title: Improving a CFD simulation support tool
-      etudiants: 2 students
-      duree: 5 weeks
-      besoin: >
-        FDS is a fire dynamics simulation package. The client wanted
-        documentation and training material so that its teams could use it
-        entirely independently, and then train its own staff.
-      objet:
-        - >
-          Develop an annotated, commented version of the Grasshopper tool that
-          generates FDS files, handling mesh decomposition of intersections and
-          exposed faces for Qarnot computations
-        - Produce the materials for a training workshop working through one test case
-    - client: For a national sports federation
-      title: Sizing a force sensor
-      etudiants: 2 students
+    - client: For a renewable energy solutions designer
+      title: Benchmark and strategy advice
+      etudiants: 3 students
       duree: 8 weeks
       besoin: >
-        As part of improving its athletes' physical preparation, the client asked
-        PEP to design a strike target with sensors measuring the force, speed and
-        power of the blows received.
+        Against the backdrop of the energy crisis, the company offers solutions
+        such as wind turbines to people living in harsh climates, to help them
+        become independent in water and energy. It wanted an outside opinion and
+        a fresh perspective on its new wind turbine.
       objet:
-        - Analyse the order of magnitude of the forces involved and select materials and sensors
-        - Carry out the necessary sizing calculations
-        - Build the sensor and run calibration tests
-    - client: For a specialist in metal fittings
-      title: 'Structural study: a glass floor'
-      etudiants: 1 student
-      duree: 2 weeks
+        - >
+          Discuss improvements to the turbine with the company's experts.
+        - >
+          Deliver a detailed report: how it works, technical pros and cons,
+          development history, areas for improvement and innovative solutions
+          to the problems encountered.
+    - client: For a major economic region
+      title: Public consultation
+      etudiants: 11 students
+      duree: 5 weeks
       besoin: >
-        The client wanted to build a glass floor for one of its own customers and
-        needed to know the standards applicable to such a structure.
+        While revising its master plan to add an environmental dimension, the
+        region asked PEP to run a public consultation.
       objet:
-        - Summarise the Eurocode standards applicable to the sizing
-        - Produce a reference guide the client can reuse for future projects
-        - Size the floor according to the Eurocodes and the materials the client uses
-  img_src: img/competences/bridge-millau.jpg
-  img: bridge-millau.jpg
-  thumbnail: bridge-millau-thumbnail.jpg
-  alt: Viaduc de Millau
-  href: /services/genie-mecanique-construction/
+        - Be present on the ground to inform residents about the master plan.
+        - Proactively gather residents' views and feedback.
+      apport: >
+        The students' energy and knowledge of the subject helped the people
+        surveyed speak freely.
+
+# ---------------------------------------------------------------------------
+- title: Calcul de Structure &amp; Modélisation Physique
+  title_plain: Calcul de Structure et Modélisation Physique
+  title_en: Structural Analysis &amp; Physical Modelling
+  slug: calcul-structure
+  color: 4a5a6e
+  tone: 2e3a4a
+  img_src: img/competences/structure.jpg
+  alt: Tour en verre en construction
+  href: /services/calcul-structure/
+  href_en: /en/services/calcul-structure/
   lead: >
-    L'excellence technique de l'École des Ponts au service de vos structures et
-    de vos procédés.
+    Éléments finis, Eurocodes et simulations thermiques pour sécuriser vos
+    projets les plus audacieux.
+  lead_en: >
+    Finite elements, Eurocodes and thermal simulation to secure your boldest
+    projects.
   prestations:
-    - Faisabilité de projets
-    - Dimensionnement et calcul de structures
-    - Études thermiques
-    - Études de coûts-matières
-  intro:
-    - >
-      Les départements de Génie Civil &amp; Construction et de Génie Mécanique &amp;
-      Matériaux incarnent l'excellence technique de l'École des Ponts. Le premier
-      forme des experts en gestion de projet, organisation de chantier, conception et
-      innovation. Le second prépare des ingénieurs capables de maîtriser les outils
-      de la mécanique tout en intégrant les enjeux actuels.
-    - >
-      Ensemble, ils offrent les compétences clés pour accompagner la transformation
-      des infrastructures et des processus industriels — du calcul de structure à la
-      vérification normative, jusqu'à la fabrication et aux essais.
-  capacites:
-    - Faisabilité pour l'industrie et le génie civil
-    - 'Ingénierie&nbsp;: dimensionnement et calcul de structures'
-    - Études thermiques et simulations
-    - Études de coûts-matières
-    - Synthèse normative et rédaction de notices techniques
-    - Études bibliographiques et réglementaires
-    - Conception, fabrication et essais de calibration
+    - Calcul par éléments finis (statique, dynamique, sismique)
+    - Dimensionnement et vérification Eurocodes
+    - Simulations thermiques dynamiques (RE2020)
+    - Diagnostic et renforcement d'ouvrages existants
+  prestations_en:
+    - Finite element analysis (static, dynamic, seismic)
+    - Eurocode design and verification
+    - Dynamic thermal simulation (RE2020)
+    - Assessment and strengthening of existing structures
+  intro: >
+    Cœur de métier historique de l'École des Ponts, notre maîtrise de la
+    mécanique des milieux continus et des Eurocodes permet de sécuriser vos
+    projets les plus audacieux tout en optimisant l'usage de la matière.
+  intro_en: >
+    The historic core of École des Ponts expertise, our command of continuum
+    mechanics and the Eurocodes secures your boldest projects while making the
+    most of every material.
+  axes:
+    - title: Dimensionner
+      text: >
+        Modélisation et calcul de structures par éléments finis sous
+        sollicitations statiques, dynamiques, sismiques ou de vent&nbsp;;
+        dimensionnement et vérification réglementaire selon les Eurocodes.
+    - title: Optimiser
+      text: >
+        Optimisation topologique pour alléger les pièces et réduire les coûts de
+        fabrication&nbsp;; caractérisation et tenue mécanique d'éco-matériaux
+        (bois, bétons bas-carbone, composites)&nbsp;; simulations thermiques
+        dynamiques et études d'inertie pour la conformité RE2020.
+    - title: Diagnostiquer
+      text: >
+        Audit d'intégrité structurelle, diagnostic de pathologies et
+        dimensionnement de renforcements pour prolonger la vie des ouvrages
+        existants.
+  axes_en:
+    - title: Design
+      text: >
+        Finite element modelling and analysis of structures under static,
+        dynamic, seismic or wind loads; design and code checks against the
+        Eurocodes.
+    - title: Optimise
+      text: >
+        Topology optimisation to lighten parts and cut manufacturing costs;
+        characterisation and mechanical performance of eco-materials (timber,
+        low-carbon concrete, composites); dynamic thermal simulation and thermal
+        inertia studies for RE2020 compliance.
+    - title: Assess
+      text: >
+        Structural integrity audits, diagnosis of defects and design of
+        strengthening works to extend the life of existing structures.
   departements:
     - name: Génie Civil et Construction (GCC)
       url: http://www.enpc.fr/genie-civil-et-construction
@@ -848,80 +617,251 @@
         ingénieurs-concepteurs capables de maîtriser les concepts et outils de la
         mécanique, de mener à bien des projets, et conscients des défis de la
         transition écologique et de la réindustrialisation.
+  departements_en:
+    - name: Civil Engineering and Construction (GCC)
+      url: http://www.enpc.fr/en/civil-engineering-and-construction
+      text: >
+        A traditional pillar of École des Ponts, the department trains students
+        in project management, site organisation, design and the development of
+        new techniques. It works closely with three research laboratories: the
+        Navier laboratory, IFSTTAR-UGE and the GSA laboratory of the
+        Paris-Malaquais School of Architecture.
+    - name: Mechanical Engineering and Materials (GMM)
+      url: http://www.enpc.fr/en/mechanical-engineering-and-materials
+      text: >
+        The department sets out to train research and design engineers able to
+        master the concepts and tools of mechanics, to see projects through, and
+        aware of the challenges of the ecological transition and
+        reindustrialisation.
   plaquettes:
+    - label: Plaquette Calcul &amp; Modélisation
+      label_en: Structural Analysis brochure
+      file: Plaquette_Structure_028.pdf
     - label: Plaquette Génie civil &amp; mécanique
+      label_en: Civil &amp; Mechanical Engineering brochure
       file: Plaquette_GCC_GMM_028.pdf
   etudes:
-    - client: Pour un bureau d'études en ingénierie
-      title: Amélioration d'un outil d'aide à la simulation CFD
+    - client: Pour une startup innovante du BTP
+      title: Notice d'un système d'échafaudage
       etudiants: 2 étudiants
       duree: 5 semaines
       besoin: >
-        FDS est un logiciel de simulation dynamique d'incendies. Le client souhaite
-        des notices et outils de formation afin que ses équipes puissent l'exploiter
-        de manière totalement indépendante, et former ensuite ses employés.
+        Le client a conçu des colonnes d'échafaudage rétractables, appelées
+        Pilon. Il souhaite une notice d'utilisation pour différents cas
+        d'usage, une représentation détaillée des éléments de la structure, une
+        révision des calculs mécaniques menés par un bureau d'études et une
+        vérification du respect des normes.
       objet:
+        - Reprendre les calculs du bureau d'études pour une nouvelle aire d'échafaudage.
         - >
-          Développer une version annotée et commentée de l'outil Grasshopper de
-          génération automatique de fichier FDS, traitant la décomposition en
-          maillages des intersections et des faces exposées pour des calculs Qarnot
-        - Élaborer les supports d'un atelier de formation traitant l'exemple d'un essai
-    - client: Pour une fédération sportive nationale
-      title: Dimensionnement d'un capteur de force
-      etudiants: 2 étudiants
-      duree: 8 semaines
-      besoin: >
-        Dans le cadre de l'amélioration de la préparation physique de ses athlètes,
-        le client a contacté PEP afin de concevoir une cible de frappe intégrant des
-        capteurs mesurant la force, la vitesse et la puissance des coups reçus.
-      objet:
-        - >
-          Analyser l'ordre de grandeur des forces en jeu et choisir les matériaux et
-          capteurs
-        - Effectuer les calculs de dimensionnement nécessaires
-        - Fabriquer le capteur et réaliser les essais de calibration
-    - client: Pour une startup innovante du BTP
-      title: Notice pour un projet d'échafaudage
-      etudiants: 1 étudiant
-      duree: 8 semaines
-      besoin: >
-        Le client propose une idée innovante de colonnes d'échafaudages rétractables.
-        Il souhaite une notice d'utilisation pour différents cas d'usage, une
-        représentation détaillée des éléments de la structure, une révision des
-        calculs mécaniques menés par un bureau d'études et une vérification du
-        respect des normes.
-      objet:
-        - Reprendre les calculs du bureau d'études avec une nouvelle aire d'échafaudage
-        - >
-          Conception informatique en «&nbsp;vue d'artiste&nbsp;» des divers éléments
-          d'ajout de l'échafaudage
-        - Conception de la notice
-    - client: Pour une entreprise de bâtiment
-      title: Recyclage et revalorisation des déchets du BTP
-      etudiants: 4 étudiants
-      duree: 9 semaines
-      besoin: >
-        Pour améliorer la gestion des déchets issus de son activité, le client
-        souhaite établir une infographie sur le recyclage et la revalorisation des
-        déchets du BTP.
-      objet:
-        - >
-          Rédaction d'une bibliographie détaillée sur la réglementation en vigueur,
-          les pratiques de chantier, les propositions d'entreprises et les limitations
-          liées aux assurances
-        - Rédaction de l'infographie et proposition des meilleures options au client
+          Concevoir en « vue d'artiste » les différents éléments d'ajout de
+          l'échafaudage.
+        - Rédiger la notice.
     - client: Pour un spécialiste des aménagements métalliques
-      title: 'Étude de structure : plancher en verre'
+      title: "Étude de structure : plancher en verre"
       etudiants: 1 étudiant
       duree: 2 semaines
       besoin: >
-        Le client souhaite réaliser un plancher en verre pour l'un de ses clients et a
-        besoin de connaître les normes en vigueur pour une telle structure.
+        Le client doit réaliser un plancher en verre et a besoin de connaître
+        les normes en vigueur pour ce type de structure.
       objet:
-        - Synthétiser les normes Eurocodes applicables au dimensionnement
+        - Synthétiser les normes Eurocodes applicables au dimensionnement du plancher.
         - >
-          Produire un document guide de référence, réutilisable par le client pour de
-          futurs projets
+          Produire un guide de référence réutilisable par le client pour ses
+          futurs projets.
         - >
-          Effectuer le dimensionnement du plancher selon les Eurocodes et les
-          matériaux utilisés par le client
+          Dimensionner le plancher selon les Eurocodes et les matériaux
+          utilisés par le client.
+  etudes_en:
+    - client: For an innovative construction start-up
+      title: User manual for a scaffolding system
+      etudiants: 2 students
+      duree: 5 weeks
+      besoin: >
+        The client designed retractable scaffolding columns called Pilon. It
+        needed a user manual covering several use cases, a detailed
+        representation of the structure's components, a review of the
+        mechanical calculations made by an engineering firm and a check of
+        compliance with standards.
+      objet:
+        - Rework the engineering firm's calculations for a new scaffolding area.
+        - Produce "artist's view" designs of the scaffolding's add-on elements.
+        - Write the manual.
+    - client: For a metal fit-out specialist
+      title: "Structural study: glass floor"
+      etudiants: 1 student
+      duree: 2 weeks
+      besoin: >
+        The client had to build a glass floor and needed to know the standards
+        that apply to this type of structure.
+      objet:
+        - Summarise the Eurocode rules that apply to the floor's design.
+        - Produce a reference guide the client can reuse on future projects.
+        - Design the floor to the Eurocodes with the client's materials.
+
+# ---------------------------------------------------------------------------
+- title: Data Science, IA &amp; Optimisation des Flux
+  title_plain: Data Science, IA et Optimisation des Flux
+  title_en: Data Science, AI &amp; Flow Optimisation
+  slug: data-ia
+  color: 4338c4
+  tone: 2a2c3a
+  img_src: img/competences/data.jpg
+  alt: Allée de baies de serveurs
+  href: /services/data-ia/
+  href_en: /en/services/data-ia/
+  lead: >
+    Algorithmes sur mesure, machine learning et recherche opérationnelle pour
+    des gains de productivité immédiats.
+  lead_en: >
+    Bespoke algorithms, machine learning and operations research for immediate
+    productivity gains.
+  prestations:
+    - Recherche opérationnelle et optimisation logistique
+    - Machine learning et maintenance prédictive
+    - Vision par ordinateur et contrôle qualité
+    - Jumeaux numériques et flux de données
+  prestations_en:
+    - Operations research and logistics optimisation
+    - Machine learning and predictive maintenance
+    - Computer vision and quality control
+    - Digital twins and data pipelines
+  intro: >
+    Forte de l'excellence de ses formations en mathématiques appliquées et en
+    informatique, notre équipe développe des algorithmes sur mesure et des
+    preuves de concept opérationnelles pour débloquer des gains de productivité
+    immédiats.
+  intro_en: >
+    Building on the École des Ponts' outstanding training in applied mathematics
+    and computer science, our team develops bespoke algorithms and working
+    proofs of concept that unlock immediate productivity gains.
+  axes:
+    - title: Optimiser vos flux
+      text: >
+        Recherche opérationnelle appliquée à vos tournées logistiques, à
+        l'ordonnancement d'ateliers et à la gestion des stocks&nbsp;;
+        modélisation de flux et jumeaux numériques de processus industriels.
+    - title: Exploiter vos données
+      text: >
+        Machine learning et modélisation statistique pour la maintenance
+        prédictive et la détection d'anomalies, vision par ordinateur pour le
+        contrôle qualité et l'inspection d'ouvrages, structuration de flux de
+        données massifs ou de réseaux de capteurs.
+    - title: Livrer un outil utilisable
+      text: >
+        Algorithmes et preuves de concept métiers interfaçables avec vos outils
+        existants (Python, Julia, C++), du prototype web à l'outil d'aide à la
+        décision.
+  axes_en:
+    - title: Optimise your flows
+      text: >
+        Operations research applied to delivery routes, workshop scheduling and
+        inventory management; flow modelling and digital twins of industrial
+        processes.
+    - title: Put your data to work
+      text: >
+        Machine learning and statistical modelling for predictive maintenance
+        and anomaly detection, computer vision for quality control and
+        structural inspection, structuring of large data streams and sensor
+        networks.
+    - title: Deliver a usable tool
+      text: >
+        Algorithms and business proofs of concept that plug into your existing
+        tools (Python, Julia, C++), from web prototype to decision-support tool.
+  departements:
+    - name: Ingénierie Mathématique et Informatique (IMI)
+      url: http://www.enpc.fr/ingenierie-mathematique-et-informatique
+      text: >
+        Le cursus IMI est entièrement dédié à l'apprentissage de la programmation,
+        avec une formation d'excellence en mathématiques et statistiques. L'École
+        abrite par ailleurs l'un des meilleurs laboratoires d'informatique de
+        France, le laboratoire Imagine.
+    - name: Génie Industriel (GI)
+      url: http://www.enpc.fr/genie-industriel
+      text: >
+        Le département Génie Industriel forme des spécialistes de la supply chain
+        et de l'organisation des systèmes industriels, rompus à l'optimisation
+        des flux et à la conception de processus.
+  departements_en:
+    - name: Mathematical and Computer Engineering (IMI)
+      url: http://www.enpc.fr/en/mathematical-and-computer-engineering
+      text: >
+        The IMI programme is devoted to programming, with outstanding training in
+        mathematics and statistics. The school is also home to one of the finest
+        computer science laboratories in France, the Imagine laboratory.
+    - name: Industrial Engineering (GI)
+      url: http://www.enpc.fr/en/industrial-engineering
+      text: >
+        The Industrial Engineering department trains specialists in supply chain
+        and industrial systems organisation, well versed in flow optimisation
+        and process design.
+  plaquettes:
+    - label: Plaquette Data &amp; IA
+      label_en: Data &amp; AI brochure
+      file: Plaquette_Data_028.pdf
+    - label: Plaquette Informatique &amp; Data
+      label_en: Computer Science &amp; Data brochure
+      file: Plaquette_IMI_028.pdf
+  etudes:
+    - client: Pour un bureau d'études en ingénierie
+      title: Optimisation de l'attribution d'appels d'offres
+      etudiants: 2 étudiants
+      duree: 10 semaines
+      besoin: >
+        Le client assiste des maîtres d'ouvrage sur des projets
+        d'infrastructures et passe à ce titre des appels d'offres de marchés de
+        travaux. Avec 95 chantiers en cours et 37 nouveaux, le traitement
+        manuel des réponses est lourd et chronophage.
+      objet:
+        - >
+          Développer un programme qui modélise l'évaluation des offres selon les
+          critères quantitatifs de qualification et le critère financier du
+          moins-disant.
+        - >
+          Formuler le problème comme une optimisation sous contrainte pour
+          obtenir la combinaison la moins chère d'entreprises capables de
+          réaliser les lots.
+    - client: Pour la Mairie de Paris
+      title: Extraction de données à partir de pièces d'identité
+      etudiants: 3 étudiants
+      duree: 17 semaines
+      besoin: >
+        La Mairie de Paris reçoit chaque année un très grand nombre de
+        documents et cherche une alternative à leur traitement manuel, en
+        s'appuyant sur les compétences des élèves des Ponts en reconnaissance et
+        traitement d'image.
+      objet:
+        - >
+          Développer un site web prototype, utilisable sur poste fixe comme sur
+          smartphone, qui permet de scanner une carte d'identité ou un
+          passeport et d'en afficher les informations utiles.
+  etudes_en:
+    - client: For an engineering consultancy
+      title: Optimising the award of tenders
+      etudiants: 2 students
+      duree: 10 weeks
+      besoin: >
+        The client provides project management assistance on infrastructure
+        projects and issues invitations to tender for construction works. With
+        95 sites under way and 37 new ones, processing bids by hand was heavy
+        and time-consuming.
+      objet:
+        - >
+          Build a program that models bid evaluation against the quantitative
+          qualification criteria and the lowest-price criterion.
+        - >
+          Frame the problem as a constrained optimisation to find the cheapest
+          combination of firms able to deliver the work packages.
+    - client: For the City of Paris
+      title: Extracting data from identity documents
+      etudiants: 3 students
+      duree: 17 weeks
+      besoin: >
+        The City of Paris receives a very large number of documents every year
+        and wanted an alternative to processing them by hand, drawing on École
+        des Ponts students' skills in image recognition and processing.
+      objet:
+        - >
+          Develop a prototype website, usable on desktop and smartphone, that
+          scans an identity card or passport and displays the relevant
+          information.

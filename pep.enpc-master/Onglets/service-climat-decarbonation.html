@@ -1,0 +1,14 @@
+---
+layout: default
+title: PEP - Climat, Décarbonation et Bilan Carbone
+description: "Bilan Carbone® certifié avec Akteo, trajectoires Net-Zero, ACV et résilience climatique : nos études pour décarboner vos activités."
+permalink: /services/climat-decarbonation/
+service: climat-decarbonation
+redirect_from:
+  - /services/transition-ecologique/
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services/header.html service=s %}
+{% include services/content.html service=s %}
+{% include home/contact.html %}

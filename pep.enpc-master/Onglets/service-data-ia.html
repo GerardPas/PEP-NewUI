@@ -1,0 +1,14 @@
+---
+layout: default
+title: PEP - Data Science, IA et Optimisation des Flux
+description: "Recherche opérationnelle, machine learning, vision par ordinateur et jumeaux numériques : des algorithmes sur mesure."
+permalink: /services/data-ia/
+service: data-ia
+redirect_from:
+  - /services/transformation-digitale/
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services/header.html service=s %}
+{% include services/content.html service=s %}
+{% include home/contact.html %}

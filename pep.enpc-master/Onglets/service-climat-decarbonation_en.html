@@ -1,0 +1,14 @@
+---
+layout: default_en
+title: PEP - Climate, Decarbonisation and Carbon Footprint
+description: "Akteo-certified Bilan Carbone®, Net-Zero pathways, life cycle assessment and climate resilience: our studies to decarbonise your business."
+permalink: /en/services/climat-decarbonation/
+service: climat-decarbonation
+redirect_from:
+  - /en/services/transition-ecologique/
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services_en/header_en.html service=s %}
+{% include services_en/content_en.html service=s %}
+{% include home_en/contact_en.html %}

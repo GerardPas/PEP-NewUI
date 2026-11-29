@@ -1,3 +1,8 @@
+{%- comment -%}
+Page /competences/ : une tuile photo pleine par offre, dans le style de la grille
+de l'accueil. Le détail de l'offre est posé sur un voile de la teinte de la photo
+(`tone` dans _data/services.yml), la couleur de l'offre (`color`) ne sert qu'au filet.
+{%- endcomment -%}
 <header class="subpages-header competences-header pep-svc-hub-header">
     <div class="container">
         <h1 class="intro-heading pep-svc-hub-title">Nos services</h1>
@@ -8,40 +13,34 @@
     <div class="container">
         <div class="pep-section-head">
             <p class="pep-svc-hub-say">
-                Quatre lignes d'intervention, portées par les départements de l'École
-                des Ponts. Plus de 20 études par an, réalisées par des élèves-ingénieurs
+                Cinq offres, portées par les départements de l'École des Ponts.
+                Plus de 30 études par an, réalisées par des élèves-ingénieurs
                 encadrés par nos chefs de projet.
             </p>
         </div>
 
         <div class="pep-hub-grid">
             {% for s in site.data.services %}
-            <article class="pep-hub-card">
-                <a class="pep-hub-media" href="{{ site.baseurl }}{{ s.href }}" tabindex="-1" aria-hidden="true">
-                    {% include responsive-image.html
-                         src=s.img_src
-                         widths="1000,600"
-                         sizes="(min-width: 768px) calc(50vw - 30px), calc(100vw - 30px)"
-                         alt="" width="1000" height="665" %}
-                </a>
+            <a class="pep-hub-card" href="{{ site.baseurl }}{{ s.href }}"
+               style="--svc: #{{ s.color }}; --tone: #{{ s.tone }};">
+                {% include responsive-image.html
+                     src=s.img_src
+                     widths="1000,600"
+                     sizes="(min-width: 992px) 370px, (min-width: 768px) calc(50vw - 30px), calc(100vw - 30px)"
+                     alt="" class="pep-hub-img" width="1000" height="665" %}
+                <span class="pep-hub-veil" aria-hidden="true"></span>
 
-                <div class="pep-hub-body">
-                    <h2 class="pep-hub-title">
-                        <a href="{{ site.baseurl }}{{ s.href }}">{{ s.title }}</a>
-                    </h2>
-                    <p class="pep-hub-lead">{{ s.lead }}</p>
-
-                    <ul class="pep-hub-items">
+                <span class="pep-hub-body">
+                    <span class="pep-hub-title">{{ s.title }}</span>
+                    <span class="pep-hub-lead">{{ s.lead }}</span>
+                    <span class="pep-hub-items">
                         {% for p in s.prestations %}
-                        <li>{{ p }}</li>
+                        <span class="pep-hub-item">{{ p }}</span>
                         {% endfor %}
-                    </ul>
-
-                    <a class="pep-link-arrow" href="{{ site.baseurl }}{{ s.href }}">
-                        Voir nos références
-                    </a>
-                </div>
-            </article>
+                    </span>
+                    <span class="pep-hub-more">Plus de détails</span>
+                </span>
+            </a>
             {% endfor %}
         </div>
 

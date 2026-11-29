@@ -40,6 +40,14 @@
                     <a href="{{ site.baseurl }}/en/team/" class="pep-nav-link">The team</a>
                 </li>
 
+                {% comment %}
+                  Les actualités ne sont rédigées qu'en français : l'onglet mène
+                  à la page française plutôt que de disparaître du menu anglais.
+                {% endcomment %}
+                <li>
+                    <a href="{{ site.baseurl }}/actualites/" class="pep-nav-link" hreflang="fr">News</a>
+                </li>
+
                 <li{% if u contains '/en/contact' %} class="pep-current"{% endif %}>
                     <a href="{{ site.baseurl }}/en/contact/" class="pep-nav-link">Contact</a>
                 </li>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: PEP - Marché, Usages et Stratégie
+description: "Études de marché, benchmarks, enquêtes terrain, concertation citoyenne et business plans : nos études pour valider un marché."
+permalink: /services/marche-strategie/
+service: marche-strategie
+redirect_from:
+  - /services/strategie-decision/
+---
+
+{% assign s = site.data.services | where: "slug", page.service | first %}
+{% include services/header.html service=s %}
+{% include services/content.html service=s %}
+{% include home/contact.html %}
